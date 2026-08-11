@@ -1,6 +1,6 @@
 # 📊 Marketing Performance Dashboard | Facebook Ads — Google Sheets
 
-<img width="2000" height="1333" alt="image" src="https://github.com/user-attachments/assets/64785a9a-5fc7-404a-a573-94f00db98ffb" />
+<img width="1200" height="600" alt="image" src="https://github.com/user-attachments/assets/64785a9a-5fc7-404a-a573-94f00db98ffb" />
 
 
 **Author:** Lê Anh Tuấn
