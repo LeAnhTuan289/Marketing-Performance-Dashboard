@@ -1,12 +1,16 @@
 # 📊 Marketing Performance Dashboard | Facebook Ads — Google Sheets
 
+<img width="2000" height="1333" alt="image" src="https://github.com/user-attachments/assets/64785a9a-5fc7-404a-a573-94f00db98ffb" />
+
+
 **Author:** Lê Anh Tuấn
 
 **Tool Used:** Google Sheets
 
 [![View Dashboard](https://img.shields.io/badge/Google%20Sheets-View%20Dashboard-34A853?style=for-the-badge&logo=googlesheets&logoColor=white)](https://docs.google.com/spreadsheets/d/1GrAzl7X06vj9XfqGydGCIcvBj4CJ520PsL0u_-1q3jU/edit?gid=828290764#gid=828290764)
 
-![Dashboard Overview](https://github.com/LeAnhTuan289/Marketing-Performance-Dashboard/blob/8a2d5b1bcf48804b63ddcdbe3c68b7f5af56ef4e/Screenshot%202026-08-11%20203936.png)
+
+<img src="https://github.com/LeAnhTuan289/Marketing-Performance-Dashboard/blob/8a2d5b1bcf48804b63ddcdbe3c68b7f5af56ef4e/Screenshot%202026-08-11%20203936.png?raw=true" width="1200">
 
 ---
 
