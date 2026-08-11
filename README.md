@@ -4,6 +4,8 @@
 
 **Tool Used:** Google Sheets
 
+[![View Dashboard](https://img.shields.io/badge/Google%20Sheets-View%20Dashboard-34A853?style=for-the-badge&logo=googlesheets&logoColor=white)](https://docs.google.com/spreadsheets/d/1GrAzl7X06vj9XfqGydGCIcvBj4CJ520PsL0u_-1q3jU/edit?gid=828290764#gid=828290764)
+
 ---
 
 ## 📑 Table of Contents
